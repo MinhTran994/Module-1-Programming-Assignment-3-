@@ -1,4 +1,6 @@
 import java.util.Scanner;
+//MINH TRAN
+//Module-1-Programming-Assignment-3-
 
 public class test3 {
     
